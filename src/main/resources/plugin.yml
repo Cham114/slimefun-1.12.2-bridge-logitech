@@ -1,0 +1,5 @@
+name: LogiTech
+version: '3-51ee3a5-port.1'
+main: dev.logitech.LogiTech
+depend: [Slimefun]
+author: matl114
